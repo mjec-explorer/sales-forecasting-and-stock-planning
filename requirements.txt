@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+lightgbm
+catboost
+holidays
+joblib
+ipykernel

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.joblib
+*.csv
+.ipynb_checkpoints/
+.DS_Store
+build/
+run_test/
+artifacts/
+catboost_info/
+venv/
+Thumbs.db
+*:Zone.Identifier
