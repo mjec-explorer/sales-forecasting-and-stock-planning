@@ -1,4 +1,3 @@
-````markdown
 # Data-Driven Daily Sales Forecasting and Demand-Based Stock Planning for Food Service Operations
 
 This repository contains the implementation for an MSc thesis project on daily dish-level sales forecasting and demand-based stock planning for food service operations with rotating weekly menus.
@@ -89,7 +88,6 @@ Stock-planning performance is evaluated using:
 
 ## Repository structure
 
-```text
 notebooks/
   Sales_Forecasting_Stock_Planning.ipynb   # main notebook
 
@@ -102,7 +100,7 @@ src/
 
 requirements.txt
 README.md
-````
+
 
 ## Running the project
 
@@ -178,6 +176,3 @@ Future extensions could include:
 This repository contains the implementation for my Masters Thesis Project on Daily dish-level Sales Forecasting and Demand-based Stock Planning for food service operations with rotating weekly menus.
 ```
 
-
-```
-```
